@@ -6,7 +6,9 @@
 //
 
 import Foundation
+#if !targetEnvironment(simulator)
 import MLKitTextRecognition
+#endif
 
 class CardHolderNameFilter : ScanFilter {
     private var cardHolderRegex: NSRegularExpression =  try! NSRegularExpression(pattern: CardScannerRegexps.cardHolderName, options: .anchorsMatchLines)

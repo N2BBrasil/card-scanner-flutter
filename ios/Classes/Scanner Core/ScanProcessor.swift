@@ -7,7 +7,9 @@
 //
 
 import UIKit
+#if !targetEnvironment(simulator)
 import MLKitTextRecognition
+#endif
 
 public protocol ScanProcessorDelegate {
     func scanProcessor(_ scanProcessor: ScanProcessor, didFinishScanning card: CardDetails)

@@ -8,8 +8,12 @@
 
 import UIKit
 import AVFoundation
+#if !targetEnvironment(simulator)
 import MLKitTextRecognition
+#endif
+#if !targetEnvironment(simulator)
 import MLKitVision
+#endif
 
 protocol CameraDelegate {
     func camera(_ camera: CameraViewController, didScan scanResult: Text)

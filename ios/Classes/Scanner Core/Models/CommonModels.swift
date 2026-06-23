@@ -6,7 +6,9 @@
 //
 
 import Foundation
+#if !targetEnvironment(simulator)
 import MLKitTextRecognition
+#endif
 
 class ScanFilterResult {
     private var visionText: Text
